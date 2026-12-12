@@ -86,7 +86,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Punkapi Agentic Access](https://apis.io/agentic-access/punkapi/punkapi-agentic-access/)
+- [Punk API Agentic Access](https://apis.io/agentic-access/punkapi/punkapi-agentic-access/)
 
 #### JSON Schema (2)
 
@@ -99,8 +99,8 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Punkapi Beer Structure](https://apis.io/json-structure/punkapi/punkapi-beer-structure/)
-- [Punkapi Error Structure](https://apis.io/json-structure/punkapi/punkapi-error-structure/)
+- [Punk API Beer Structure](https://apis.io/json-structure/punkapi/punkapi-beer-structure/)
+- [Punk API Error Structure](https://apis.io/json-structure/punkapi/punkapi-error-structure/)
 
 #### JSON-LD (1)
 
@@ -118,8 +118,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Punkapi Beer Example](https://apis.io/examples/punkapi/punkapi-beer-example/)
-- [Punkapi Error Example](https://apis.io/examples/punkapi/punkapi-error-example/)
+- [Punk API Beer Example](https://apis.io/examples/punkapi/punkapi-beer-example/)
+- [Punk API Error Example](https://apis.io/examples/punkapi/punkapi-error-example/)
 
 #### Collections (2)
 
@@ -139,25 +139,26 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Punkapi Domain Security](https://apis.io/security/punkapi/punkapi-domain-security/)
+- [Punk API Domain Security](https://apis.io/security/punkapi/punkapi-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Punkapi Plans Pricing](https://apis.io/plans/punkapi/punkapi-plans-pricing/)
+- [Punk API Plans Pricing](https://apis.io/plans/punkapi/punkapi-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Punkapi Rate Limits](https://apis.io/rate-limits/punkapi/punkapi-rate-limits/)
+- [Punk API Rate Limits](https://apis.io/rate-limits/punkapi/punkapi-rate-limits/)
 
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://punkapi.com)
+- [Documentation](https://docs.docker.com/)
 - [GitHub](https://github.com/sammdec)
 
 ## API Evangelist rating
